@@ -1,0 +1,19 @@
+const PRODUK=[
+{id:1,nama:"Paracetamol 500 mg",kategori:"Obat Bebas",harga:5000,satuan:"1 strip, 10 tablet",unggulan:true,foto:"produk-1.jpg",alt:"Kotak dan strip tablet paracetamol 500 mg",deskripsi:"Obat bebas untuk menurunkan demam dan meredakan nyeri ringan. Baca aturan pakai pada kemasan dan tanyakan apoteker jika ragu."},
+{id:2,nama:"Hevit-C 500 mg",kategori:"Vitamin",harga:12000,satuan:"1 strip, 10 tablet",unggulan:true,foto:"produk-2.png",alt:"Strip tablet Hevit-C vitamin C 500 mg",deskripsi:"Suplemen vitamin C (Hevit-C) untuk membantu memenuhi kebutuhan harian. Simpan di tempat sejuk dan kering."},
+{id:3,nama:"Antasida Doen",kategori:"Obat Bebas",harga:4500,satuan:"1 strip, 10 tablet kunyah",foto:"produk-3.jpg",alt:"Kotak dan strip tablet Antasida Doen",deskripsi:"Obat bebas untuk meredakan gejala maag seperti perih dan kembung. Kunyah sebelum ditelan sesuai petunjuk kemasan."},
+{id:4,nama:"Masker Medis 3 Ply",kategori:"Alat Kesehatan",harga:30000,satuan:"1 kotak, 50 lembar",foto:"produk-4.jpg",alt:"Kotak dan bungkus masker medis tiga lapis, isi 50 lembar",deskripsi:"Masker sekali pakai tiga lapis dengan kawat hidung dan tali telinga elastis."},
+{id:5,nama:"Termometer Digital Omron MC-341",kategori:"Alat Kesehatan",harga:65000,satuan:"1 unit",unggulan:true,foto:"produk-5.jpg",alt:"Termometer digital Omron MC-341 dengan kemasannya",deskripsi:"Termometer digital dengan layar angka jelas dan bunyi saat pengukuran selesai. Baterai sudah termasuk."},
+{id:6,nama:"Minyak Kayu Putih Cajuput Oil 60 ml",kategori:"Perawatan",harga:22000,satuan:"1 botol, 60 ml",foto:"produk-6.jpg",alt:"Dua botol minyak kayu putih Cajuput Oil 60 ml",deskripsi:"Minyak oles untuk memberi rasa hangat pada badan. Hanya untuk pemakaian luar."},
+{id:7,nama:"Hand Sanitizer Instance 100 ml",kategori:"Perawatan",harga:15000,satuan:"1 botol, 100 ml",foto:"produk-7.jpg",alt:"Botol semprot hand sanitizer Instance 100 ml",deskripsi:"Pembersih tangan cair berkadar alkohol 75% dalam botol semprot, praktis dibawa di tas. Gunakan saat sabun dan air tidak tersedia."},
+{id:8,nama:"Enervon-C Multivitamin",kategori:"Vitamin",harga:45000,satuan:"1 botol, 30 tablet",foto:"produk-8.jpg",alt:"Botol dan kotak Enervon-C Multivitamin isi 30 tablet",deskripsi:"Suplemen multivitamin yang membantu menjaga daya tahan tubuh. Ikuti aturan pakai pada kemasan."}];
+const GALERI=[
+{foto:"galeri-1.jpg",alt:"Bagian dalam apotek dengan etalase obat, rak, dan tirai merah muda",lokasi:"Ruang pelayanan, Gabe Farma, Sipoholon",tanggal:"Desember 2026",fotografer:"Dwi Careva Hutauruk"},
+{foto:"galeri-2.jpg",alt:"Etalase obat keras dengan tanda wajib resep dokter",lokasi:"Etalase obat keras, Gabe Farma, Sipoholon",tanggal:"Desember 2026",fotografer:"Dwi Careva Hutauruk"},
+{foto:"galeri-3.jpg",alt:"Rak obat serta minuman dan snack sehat",lokasi:"Rak minuman dan snack sehat, Gabe Farma, Sipoholon",tanggal:"Desember 2026",fotografer:"Dwi Careva Hutauruk"},
+{foto:"galeri-4.jpg",alt:"Rak susu, popok, dan perlengkapan bayi",lokasi:"Rak perlengkapan bayi, Gabe Farma, Sipoholon",tanggal:"Desember 2026",fotografer:"Dwi Careva Hutauruk"},
+{foto:"galeri-5.jpg",alt:"Etalase utama dengan apoteker bekerja di balik meja",lokasi:"Etalase utama, Gabe Farma, Sipoholon",tanggal:"Desember 2026",fotografer:"Dwi Careva Hutauruk"},
+{foto:"galeri-6.jpg",alt:"Etalase dan rak obat dilihat dari arah pintu",lokasi:"Area pelayanan, Gabe Farma, Sipoholon",tanggal:"Desember 2026",fotografer:"Dwi Careva Hutauruk"},
+{foto:"galeri-7.jpg",alt:"Apoteker bersama anggota tim di depan rak obat",lokasi:"Rak obat, Gabe Farma, Sipoholon",tanggal:"Desember 2026",fotografer:"Dwi Careva Hutauruk"},
+{foto:"galeri-8.jpg",alt:"Sudut ruang tunggu dengan kursi dan pohon Natal",lokasi:"Ruang tunggu, Gabe Farma, Sipoholon",tanggal:"Desember 2026",fotografer:"Dwi Careva Hutauruk"}];
+const rp=n=>"Rp"+n.toLocaleString("id-ID");
